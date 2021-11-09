@@ -1,1 +1,0 @@
-Na het afronden van mijn visitekaartje heb ik het online gezet met een custom domeinnaam. In de klas werd stap voor stap uitgelegd hoe dit moest. Je kunt het visitekaartje bekijken via deze link: http://chaan.student.fdnd.nl/
