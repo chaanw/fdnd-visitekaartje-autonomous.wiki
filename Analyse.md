@@ -1,1 +1,1 @@
-## 
+Ik heb eerst naar het voorbeeld visitekaartje gekeken en heb daar een beetje inspiratie uitgehaald. Omdat ik weinig ervaring heb met coderen heb ik ook goed naar de code gekeken om te begrijpen hoe alles werkt. 
