@@ -1,0 +1,1 @@
+In de ontwerpfase heb ik eerst alle informatie verzameld van wat ik in het visitekaartje wilde laten zien. Vervolgens heb ik een aantal schetsen gemaakt. Één van die schetsen heb ik uitgewerkt in Sketch. Omdat ik al ervaring heb met design was dit vrij eenvoudig. 
